@@ -1,0 +1,41 @@
+{
+  "name": "battleship",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+"build": "webpack --mode production",
+    "dev": "webpack serve --mode development --open",
+    "test": "jest",
+    "lint": "eslint ."  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanwa1/Battleship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tanwa1/Battleship/issues"
+  },
+  "homepage": "https://github.com/tanwa1/Battleship#readme",
+  "description": "",
+  "devDependencies": {
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@eslint/js": "^10.0.1",
+    "babel-jest": "^30.5.2",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "jest-environment-jsdom": "^30.5.2",
+    "sass": "^1.108.2",
+    "sass-loader": "^17.1.1",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.2",
+    "webpack-dev-server": "^6.2.0"
+  }
+}
